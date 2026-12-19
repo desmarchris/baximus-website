@@ -72,3 +72,11 @@
 .team span{display:block;margin-top:5px;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
 @media(max-width:560px){.team{grid-template-columns:1fr}}
 
+
+/* Dec 19 QA fixes */
+.team{border-top:0;padding-top:0}
+.case .text-link{align-self:flex-start}
+@media(max-width:1050px){.approach h2{font-size:clamp(40px,6vw,60px)}}
+@media(max-width:900px){.case-stat{min-height:0}}
+@media(max-width:760px){.approach h2{font-size:clamp(44px,13.5vw,60px)}.contact h2{font-size:clamp(48px,15vw,69px)}.footer small{grid-column:1/-1;text-align:left}}
+@media(max-width:760px){.approach h2 em{display:inline}}
